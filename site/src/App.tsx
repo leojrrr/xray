@@ -27,7 +27,7 @@ const X_FONT = '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica
 
 function Action({ icon: Icon, count, show = true }: { icon: typeof Heart; count?: string; show?: boolean }) {
   return (
-    <span className="flex items-center text-[#536471]">
+    <span className="flex items-center text-[#536471] dark:text-[#71767b]">
       <Icon className="size-4 sm:size-[18.75px]" strokeWidth={1.7} />
       {count && (
         <span className={cn('ps-1 text-xs tabular-nums sm:text-[13px] transition-opacity duration-500', !show && 'opacity-0')}>
@@ -57,16 +57,16 @@ function SamplePost() {
         </label>
       </div>
 
-      <article className="flex gap-2 px-3 pt-3 pb-3 text-[#0f1419] sm:px-4" style={{ fontFamily: X_FONT }}>
-        <img src={POST.avatar} alt="" className="size-10 shrink-0 rounded-full bg-[#eff3f4]" />
+      <article className="flex gap-2 px-3 pt-3 pb-3 text-[#0f1419] sm:px-4 dark:text-[#e7e9ea]" style={{ fontFamily: X_FONT }}>
+        <img src={POST.avatar} alt="" className="size-10 shrink-0 rounded-full bg-[#eff3f4] dark:bg-[#2f3336]" />
         <div className="min-w-0 flex-1">
           <div className="flex items-start gap-1 text-[15px] leading-5">
             <div className="flex min-w-0 flex-1 items-center gap-1">
               <span className="font-bold">{POST.name}</span>
               <BadgeCheck className="size-[18px] shrink-0 fill-[#1d9bf0] text-white" strokeWidth={2.2} aria-label="Verified" />
-              <a href={POST.url} className="truncate text-[#536471] hover:underline">@{POST.handle} · {POST.date}</a>
+              <a href={POST.url} className="truncate text-[#536471] dark:text-[#71767b] hover:underline">@{POST.handle} · {POST.date}</a>
             </div>
-            <Ellipsis className="size-[18.75px] shrink-0 text-[#536471]" strokeWidth={1.6} />
+            <Ellipsis className="size-[18.75px] shrink-0 text-[#536471] dark:text-[#71767b]" strokeWidth={1.6} />
           </div>
           <p className="text-[15px] leading-5">{POST.text}</p>
 
@@ -93,7 +93,7 @@ function SamplePost() {
       </article>
 
       <div
-        className={cn('absolute inset-x-0 bottom-0 h-[3px] bg-[#eff3f4] transition-opacity duration-300', !on && 'opacity-0')}
+        className={cn('absolute inset-x-0 bottom-0 h-[3px] bg-[#eff3f4] dark:bg-[#2f3336] transition-opacity duration-300', !on && 'opacity-0')}
         aria-hidden="true"
       >
         <div

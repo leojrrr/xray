@@ -8,8 +8,18 @@
     <meta property="og:title" content="Xray: see through every post" />
     <meta property="og:description" content="Views, bookmarks, and a quiet signal for what’s a banger and what’s fake on X. Free for Chrome." />
     <link rel="icon" href="./icon.png" />
-    <script type="module" crossorigin src="./assets/index-DhftyhOS.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DEUo9jDV.css">
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      // Follow the system's light or dark setting, live.
+      (function () {
+        var m = matchMedia('(prefers-color-scheme: dark)')
+        var apply = function () { document.documentElement.classList.toggle('dark', m.matches) }
+        apply()
+        m.addEventListener('change', apply)
+      })()
+    </script>
+    <script type="module" crossorigin src="./assets/index-9jmS9IJ0.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B7Mhn4V1.css">
   </head>
   <body>
     <div id="root"></div>
