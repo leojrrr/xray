@@ -35,7 +35,7 @@ X's page already contains each post's counts (in its React/Relay data). Xray rea
 ./build.sh   # creates dist/xray.zip
 ```
 
-`docs/` is the website (GitHub Pages). `store/` has the Chrome Web Store listing text.
+The website lives in `site/` (React + Tailwind + shadcn/ui). `cd site && npm install && npm run build` builds it into `docs/`, which GitHub Pages serves. `store/` has the Chrome Web Store listing text.
 
 ## License
 
