@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Xray</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>Xray</h1>
+    <p>Choose what shows under each post. Drag to reorder.</p>
+  </header>
+
+  <section class="preview" aria-label="Preview">
+    <div class="preview-bar" id="preview"></div>
+    <div class="preview-lanes" id="preview-lanes" aria-hidden="true"></div>
+  </section>
+
+  <ul class="list" id="list" aria-label="Stats"></ul>
+
+  <h2>Indicators</h2>
+  <p class="sub">Bars on the post divider. Turn on several and they stack.</p>
+  <ul class="list" id="indicators" aria-label="Indicators"></ul>
+
+  <footer>
+    <button type="button" id="reset" class="link">Reset to default</button>
+    <span class="saved" id="saved" aria-live="polite"></span>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
