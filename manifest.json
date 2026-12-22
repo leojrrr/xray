@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Xray: views & signals for X",
-  "version": "1.8.0",
+  "version": "1.8.1",
   "description": "Brings back view counts in your X (Twitter) feed, shows bookmark counts, and adds banger, legit and outlier bars to every post.",
   "icons": {
     "16": "icons/16.png",

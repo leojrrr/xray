@@ -259,7 +259,9 @@
     const src = tweet.retweeted_status && tweet.retweeted_status.bookmark_count != null ? tweet.retweeted_status : tweet;
     const n = Number(src.bookmark_count) || 0;
     let box = row.querySelector(':scope > .xvf-bm');
-    if (!n) { if (box) { box.remove(); fit(false); } return; }   // like X: no number when it's 0
+    // X renders the count itself on a post's own page: don't add a second one.
+    const native = [...row.children].some((c) => !c.classList.contains('xvf-bm') && /\d/.test(c.textContent));
+    if (!n || native) { if (box) { box.remove(); fit(false); } return; }   // like X: no number when it's 0
     if (!box) {
       if (!template) return;
       const tb = textBoxOf(template);
